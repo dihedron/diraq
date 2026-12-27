@@ -46,7 +46,7 @@ jobs:
 
       # sets the Manual; make manual (a GoReleaser hook) finds it already built
       - name: Set the Manual with aldvs
-        uses: dihedron/aldvs@42b13787d78be55e57181ac96d6f3b2942e5ce9a # v0.17.0
+        uses: dihedron/aldvs@a8e5baa7a2208ba1cbde930bd444d3a4fd35ca48 # v0.21.0
         with:
           version: v0.17.0
           files: docs/manual.adoc
